@@ -425,11 +425,6 @@ div.nav2 ul li {
     transition: 0.3s;
 }
 
-/* Responsive image */
-.img {
-    max-width: 20%;
-    height: auto;
-}
 
 /* Define scrollbar styles */
 .overlay-content::-webkit-scrollbar {
