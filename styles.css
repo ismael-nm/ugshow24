@@ -1,0 +1,477 @@
+body {
+    width: 90%;
+    margin: auto;
+    background-image: url('');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: 45%;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+@media screen and (max-width: 850px) {
+    body {
+        width: 100%;
+        background-size: 80%;
+        background-position: center;
+        background-attachment: fixed;
+    }
+}
+
+main {
+    margin-bottom: 10rem;
+}
+
+header {
+    line-height: 1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    gap: auto;
+    top: 50px;
+}
+
+h1 {
+    font-family: "Gabarito", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 0rem;
+    font-optical-sizing: auto;
+    color: darkslategray;
+}
+
+h2 {
+    font-family: "Gabarito", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+h3 {
+    font-family: "forma-djr-display", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+p {
+    font-family: "Gabarito", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 0rem;
+    font-optical-sizing: auto;
+    color: darkslategray;
+}
+
+ul {
+    margin-bottom: 100px;
+}
+
+.artist {
+    font-size: 4rem;
+}
+
+.piece-name {
+    font-size: 2rem;
+    color: darkslategray;
+}
+
+.medium {
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    color: rgb(141, 147, 147);
+}
+
+.piece-info {
+    font-size: 1.5rem;
+}
+
+blockquote{
+    font-family: "Gabarito", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 0rem;
+    font-optical-sizing: auto;
+    color: darkslategray;
+    font-size: 1.5rem;
+}
+
+@media screen and (max-width: 850px) {
+    .artist {
+       font-size: 3rem; 
+    }
+}
+
+.header-info {
+    text-align: left;
+    position: relative;
+    width: 35rem;
+    font-size: 2.5rem;
+    margin: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.header-info:hover {
+    color: #e517ef;
+    text-decoration: underline;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+
+.saveasimg {
+    display: flex;
+    flex-shrink: 1;
+    overflow: hidden;
+    height: auto;
+    width: 100%;
+    position: relative;
+    object-fit: scale-down;
+    min-width: 5rem;
+    max-width: 30rem;
+    left: 30px;
+}
+
+@media screen and (max-width: 850px) {
+    .saveasimg {
+        width: 80%;
+    }
+}
+
+.nav2 {
+    margin-top: 30rem;
+    width: 90%;
+    bottom: 10rem;
+}
+
+div.nav2 ul li {
+    float: left;
+    padding: 2px;
+    margin: 1px;
+    overflow: auto;
+    list-style-type: none;
+}
+
+@media screen and (max-width: 850px) {
+    .nav2{
+        margin-top: 10rem;
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 850px) {
+    div.nav2 ul li{
+        padding: 0.5px;
+    }
+}
+
+.names {
+    font-family: "Gabarito", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 0rem;
+    font-optical-sizing: auto;
+    color: darkslategray;
+    font-size: 2.5rem;
+    text-decoration: none;
+}
+
+.names:hover {
+    color: #e517ef;
+    text-decoration: underline;
+    transition: 0.2s;
+}
+
+@media screen and (max-width: 850px) {
+    .names, .header-info {
+    font-size: 1.5rem;
+    }
+}
+
+.dma {
+    text-decoration: none;
+    color: darkslategray;
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    justify-content: center;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+    overflow-y: scroll;
+}
+
+.overlay-content {
+    position: fixed;
+    height: auto;
+    width: 50%;
+    align-items: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    padding: 2.5rem 7rem;
+    border-width: 0.0rem;
+    border-radius: 5rem;
+    max-height: calc(90% - 50px);
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+#overlayBackdrop {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.overlay-bar {
+    overflow-y: auto;
+}
+
+.overlay-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 1rem;
+    display: block;
+    border: 0px solid #e517ef
+}
+
+.overlay-image:hover {
+    opacity: 60%;
+    transition: 1s;
+    cursor: pointer;
+    border: 5px solid #e517ef;
+    scale: 0.96;
+}
+
+
+@media screen and (max-width: 850px) {
+    .overlay-content {
+        width: 80%;
+        padding: 1.5rem 2rem;
+        border-radius: 2.5rem;
+    }
+}
+@media screen and (max-width: 850px) {
+    .overlay {
+        height: 100%;
+    }
+}
+
+.nav-button {
+    font-family: sans-serif;
+    font-style: normal;
+    font-weight: 440;
+    margin: 4rem 0;
+    font-size: 1.85rem;
+    color: #00000070;
+    background: #ffffff;
+    display: flex;
+    border-style: solid;
+    border-color: #00000070;
+    border-width: 2px;
+    border-radius: 999rem;
+    padding: 1rem 2rem;
+}
+
+.nav-button-top {
+    font-family: sans-serif;
+    font-style: normal;
+    font-weight: 440;
+    margin: 10px 0;
+    font-size: 1rem;
+    color: #00000070;
+    background: #ffffff;
+    display: flex;
+    border-style: solid;
+    border-color: #00000070;
+    border-width: 1px;
+    border-radius: 999rem;
+    padding: 0.5rem 1.5rem;
+}
+
+.nav-button:hover, .nav-button-top:hover {
+    color: #fff;
+    background-color: #e517ef;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+@media screen and (max-width: 850px) {
+    .nav-button {
+        font-size: 1.5rem;
+        padding: 0.5rem 1.5rem;
+        margin: 20px 0;
+        border-width: 1px;
+    }
+}
+
+@media screen and (max-width: 850px) {
+    .nav-button-top {
+        font-size: 1.5rem;
+    }
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0, 0, 0);
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    display: block;
+    position: fixed;
+    top: 50%; /* Vertical center */
+    left: 50%; /* Horizontal center */
+    transform: translate(-50%, -50%);
+    margin: auto;
+    width: auto;
+    height: auto;
+    max-width: 90%;
+    max-height: 85%
+}
+
+.button-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Add animation */
+.modal-content {
+    animation-name: zoom;
+    animation-duration: 0.2s;
+}
+
+@keyframes zoom {
+    from {
+        transform: scale(0.9)
+    }
+
+    to {
+        transform: scale(1)
+    }
+}
+
+@keyframes dezoom {
+    from {
+        transform: scale(1)
+    }
+
+    to {
+        transform: scale(0.9)
+    }
+}
+
+.close {
+    z-index: 3;
+    position: absolute;
+    top: -27px;
+    left: 48%;
+    transform: translateX(-50%); 
+    font-size: 25px;
+    font-family: sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    margin: 2rem;
+    color: #ffffff;
+    background: #ff0000;
+    border: 2px solid #ffffff;
+    border-radius: 999rem;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    opacity: 0;
+    animation: fadeInDelay 2s forwards;
+}
+
+@keyframes fadeInDelay {
+    0% {
+        opacity: 0;
+    }
+    90% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.close:hover,
+.close:focus {
+    color: #fff;
+    background-color: #e517ef;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Responsive image */
+.img {
+    max-width: 20%;
+    height: auto;
+}
+
+/* Define scrollbar styles */
+.overlay-content::-webkit-scrollbar {
+    width: 15px;
+    height: auto;
+    -webkit-overflow-scrolling: auto;
+    /* Optional: Enables smooth scrolling */
+    position: relative;
+}
+
+/* Track styles (the area behind the scrollbar) */
+.overlay-content::-webkit-scrollbar-track {
+    background: transparent;
+    /* Background color of the track  but doesn't maktter in this case since it's transperant*/
+}
+
+/* Handle styles (the draggable part of the scrollbar) */
+.overlay-content::-webkit-scrollbar-thumb {
+    background: #e517ef;
+    border-radius: 99px;
+    /* Color of the handle */
+}
+
+/* Handle hover styles */
+.overlay-content::-webkit-scrollbar-thumb:hover {
+    background: #555;
+    /* Color of the handle on hover */
+}
+
+.overlay-content::-webkit-scrollbar-corner {
+    background-color: transparent; /* Background color of the scrollbar corner */
+}
+/* use this code for smaller screen adaptability
+@media screen and (max-width: 768px) {
+    .nav {
+        insert code -x;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .nav {
+        insert code; 0px
+    }
+}
+*/
